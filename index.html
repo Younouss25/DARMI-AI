@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documents Légaux - Darmi AI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 80px 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 60px 40px;
+        }
+        .documents-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        .document-card {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .document-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.3);
+            border-color: #764ba2;
+        }
+        .document-card .icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        .document-card h3 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.3em;
+        }
+        .document-card p {
+            color: #666;
+            font-size: 0.95em;
+            margin-bottom: 20px;
+        }
+        .document-card a {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .document-card a:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+        .info-section {
+            background: #f0f4ff;
+            border-left: 4px solid #667eea;
+            padding: 30px;
+            border-radius: 8px;
+            margin: 40px 0;
+        }
+        .info-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+        .info-section ul {
+            margin-left: 20px;
+        }
+        .info-section li {
+            margin-bottom: 10px;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 40px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #eee;
+        }
+        .language-toggle {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .language-toggle a {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .language-toggle a:hover {
+            background: #764ba2;
+            transform: scale(1.05);
+        }
+        @media (max-width: 768px) {
+            .header {
+                padding: 50px 20px;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+            .content {
+                padding: 30px 20px;
+            }
+            .documents-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📋 Documents Légaux</h1>
+            <p>Darmi AI - Transparence et Conformité</p>
+        </div>
+        
+        <div class="content">
+            <div class="language-toggle">
+                <a href="legal-index-en.html">🇬🇧 English Version</a>
+            </div>
+
+            <h2 style="color: #667eea; text-align: center; margin-bottom: 40px;">Accédez à nos documents légaux</h2>
+
+            <div class="documents-grid">
+                <div class="document-card">
+                    <div class="icon">🔒</div>
+                    <h3>Politique de Confidentialité</h3>
+                    <p>Découvrez comment nous collectons, utilisons et protégeons vos données personnelles.</p>
+                    <a href="privacy-policy.html">Lire le document</a>
+                </div>
+
+                <div class="document-card">
+                    <div class="icon">💳</div>
+                    <h3>Conditions d'Abonnement</h3>
+                    <p>Informations complètes sur notre abonnement Premium à 19,99€/mois.</p>
+                    <a href="subscription-terms.html">Lire le document</a>
+                </div>
+
+                <div class="document-card">
+                    <div class="icon">⚖️</div>
+                    <h3>Conditions d'Utilisation</h3>
+                    <p>Règles et restrictions pour l'utilisation de l'Application Darmi AI.</p>
+                    <a href="terms-of-use.html">Lire le document</a>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>ℹ️ À Propos de ces Documents</h2>
+                <p>Tous nos documents légaux sont :</p>
+                <ul>
+                    <li><strong>✓ Conformes au RGPD</strong> - Respectent la protection des données en Europe</li>
+                    <li><strong>✓ Conformes à Google Play</strong> - Satisfont les exigences de l'App Store</li>
+                    <li><strong>✓ Multilingues</strong> - Disponibles en français et anglais</li>
+                    <li><strong>✓ À jour</strong> - Dernière mise à jour : 3 avril 2026</li>
+                    <li><strong>✓ Transparents</strong> - Expliquent clairement vos droits et nos responsabilités</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h2>💰 Tarification Transparente</h2>
+                <p><strong>Darmi AI Premium : 19,99€ par mois</strong></p>
+                <ul>
+                    <li>✓ Accès illimité à tous les 6 assistants IA</li>
+                    <li>✓ Conversations illimitées</li>
+                    <li>✓ Renouvellement automatique chaque mois</li>
+                    <li>✓ Annulation possible à tout moment</li>
+                    <li>✓ Remboursement possible dans les 48 heures</li>
+                </ul>
+            </div>
+
+            <div class="info-section">
+                <h2>🛡️ Vos Droits (RGPD)</h2>
+                <p>En tant qu'utilisateur de Darmi AI, vous avez le droit de :</p>
+                <ul>
+                    <li>✓ Accéder à vos données personnelles</li>
+                    <li>✓ Rectifier les informations inexactes</li>
+                    <li>✓ Supprimer vos données (droit à l'oubli)</li>
+                    <li>✓ Exporter vos données (portabilité)</li>
+                    <li>✓ Retirer votre consentement à tout moment</li>
+                </ul>
+                <p style="margin-top: 15px;"><strong>Pour exercer ces droits :</strong> Contactez-nous à <strong>privacy@darmi-ai.com</strong></p>
+            </div>
+
+            <div class="info-section">
+                <h2>📞 Support et Contact</h2>
+                <ul>
+                    <li><strong>Questions légales :</strong> legal@darmi-ai.com</li>
+                    <li><strong>Confidentialité :</strong> privacy@darmi-ai.com</li>
+                    <li><strong>Support client :</strong> support@darmi-ai.com</li>
+                    <li><strong>Délai de réponse :</strong> 24-48 heures</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Darmi AI v9.1</strong> - Tous droits réservés © 2026</p>
+            <p>Conformité RGPD | Conformité Google Play | Droit français</p>
+            <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">
+                Version française | <a href="legal-index-en.html" style="color: #667eea;">English version</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
